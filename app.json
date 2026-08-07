@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Centre For Advance Dentistry",
+    "slug": "centre-for-advance-dentistry",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F766E"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.advancedentistry.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Allows the app to show your location relative to Centre For Advance Dentistry for turn-by-turn directions.",
+        "NSCameraUsageDescription": "Allows taking photos of dental concerns for appointment consults."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F766E"
+      },
+      "package": "com.advancedentistry.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "CALL_PHONE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "webpack"
+    },
+    "extra": {
+      "clinicName": "Centre For Advance Dentistry",
+      "doctorName": "Dr. Ganesh Janjal",
+      "coordinates": {
+        "latitude": 19.8665247,
+        "longitude": 75.3409493
+      },
+      "phone": "+91 98765 43210",
+      "emergencyPhone": "+91 98765 00000",
+      "whatsapp": "+919876543210",
+      "address": "Centre For Advance Dentistry, Near Kranti Chowk, Chhatrapati Sambhajinagar (Aurangabad), Maharashtra 431001"
+    }
+  }
+}

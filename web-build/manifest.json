@@ -1,0 +1,22 @@
+{
+  "background_color": "#0F766E",
+  "description": "Mobile application for Centre For Advance Dentistry - Dr. Ganesh Janjal",
+  "display": "standalone",
+  "lang": "en",
+  "name": "Centre For Advance Dentistry",
+  "short_name": "Centre For Advance Dentistry",
+  "start_url": "/?utm_source=web_app_manifest",
+  "orientation": "portrait",
+  "related_applications": [
+    {
+      "platform": "itunes",
+      "id": "com.advancedentistry.app"
+    },
+    {
+      "platform": "play",
+      "url": "http://play.google.com/store/apps/details?id=com.advancedentistry.app",
+      "id": "com.advancedentistry.app"
+    }
+  ],
+  "prefer_related_applications": true
+}
