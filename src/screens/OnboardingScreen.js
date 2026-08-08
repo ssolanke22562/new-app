@@ -44,7 +44,9 @@ export const OnboardingScreen = ({ onFinish }) => {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.topRow}>
-        <Text style={styles.brandTitle}>Centre For Advance Dentistry</Text>
+        <Text style={styles.brandTitle} numberOfLines={1}>
+          Dr. Patil's Centre of Advance Dentistry
+        </Text>
         <TouchableOpacity onPress={onFinish}>
           <Text style={styles.skipText}>Skip</Text>
         </TouchableOpacity>

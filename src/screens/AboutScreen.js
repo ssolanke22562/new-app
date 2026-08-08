@@ -4,7 +4,7 @@ import { COLORS, SHADOWS } from '../theme/colors';
 import { CLINIC_INFO } from '../data/mockData';
 import { LightboxGallery } from '../components/LightboxGallery';
 import { WorkingHoursTable } from '../components/WorkingHoursTable';
-import { Award, MapPin, Navigation, CheckCircle2, Phone, Mail, Globe } from 'lucide-react-native';
+import { Award, MapPin, Navigation, CheckCircle2, Phone, Mail, Globe, ShieldAlert, Download } from 'lucide-react-native';
 
 export const AboutScreen = () => {
   const handleOpenMaps = () => {
@@ -25,31 +25,31 @@ export const AboutScreen = () => {
 
   return (
     <ScrollView style={styles.container} showsVerticalScrollIndicator={false}>
-      {/* Clinic Header Banner */}
+      {/* Clinic Banner Header */}
       <View style={styles.bannerCard}>
         <Image
-          source={{ uri: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=800' }}
-          style={styles.bannerImg}
+          source={require('../../assets/logo.png')}
+          style={styles.logoBannerImg}
+          resizeMode="contain"
         />
-        <View style={styles.bannerOverlay}>
-          <Text style={styles.bannerTitle}>{CLINIC_INFO.name}</Text>
-          <Text style={styles.bannerTagline}>{CLINIC_INFO.tagline}</Text>
-        </View>
+        <Text style={styles.bannerTitle}>{CLINIC_INFO.name}</Text>
+        <Text style={styles.bannerTagline}>{CLINIC_INFO.tagline}</Text>
       </View>
 
       {/* Doctor Profile Detailed Card */}
       <View style={styles.doctorDetailCard}>
         <View style={styles.doctorHeader}>
           <Image
-            source={{ uri: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=400' }}
+            source={require('../../assets/dr_ganesh_janjal.png')}
             style={styles.docAvatar}
+            resizeMode="cover"
           />
           <View style={{ flex: 1, marginLeft: 14 }}>
             <Text style={styles.docName}>{CLINIC_INFO.doctorName}</Text>
             <Text style={styles.docQual}>{CLINIC_INFO.qualifications}</Text>
             <View style={styles.badgeRow}>
               <Award size={14} color={COLORS.primary} />
-              <Text style={styles.badgeText}>Senior Dental Surgeon & Implantologist</Text>
+              <Text style={styles.badgeText}>Lead Dental Surgeon & Implantologist</Text>
             </View>
           </View>
         </View>
@@ -72,13 +72,24 @@ export const AboutScreen = () => {
       {/* Dynamic Working Hours */}
       <WorkingHoursTable />
 
+      {/* Google Play Protect Installation Guide Card */}
+      <View style={styles.playProtectCard}>
+        <View style={styles.playProtectHeader}>
+          <ShieldAlert size={22} color={COLORS.warning} style={{ marginRight: 8 }} />
+          <Text style={styles.playProtectTitle}>Google Play Protect Installation Notice</Text>
+        </View>
+        <Text style={styles.playProtectDesc}>
+          If Android shows "Blocked by Play Protect" or "Unrecognized App" when installing this direct APK download, tap <Text style={{ fontWeight: '800', color: COLORS.textPrimary }}>"More details"</Text> and select <Text style={{ fontWeight: '800', color: COLORS.primary }}>"Install anyway"</Text>. This is standard for direct APK installs outside Google Play Store.
+        </Text>
+      </View>
+
       {/* Interactive Location & Navigation Map Card */}
       <View style={styles.mapCard}>
         <View style={styles.mapHeader}>
           <MapPin size={20} color={COLORS.primary} style={{ marginRight: 8 }} />
           <View style={{ flex: 1 }}>
             <Text style={styles.mapTitle}>Clinic Location & Map</Text>
-            <Text style={styles.mapSub}>Coordinates: {CLINIC_INFO.coordinates.latitude}, {CLINIC_INFO.coordinates.longitude}</Text>
+            <Text style={styles.mapSub}>Near Kranti Chowk, Chhatrapati Sambhajinagar</Text>
           </View>
         </View>
 
@@ -108,7 +119,7 @@ export const AboutScreen = () => {
         </View>
       </View>
 
-      <View style={{ height: 100 }} />
+      <View style={{ height: 140 }} />
     </ScrollView>
   );
 };
@@ -119,32 +130,34 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.background,
   },
   bannerCard: {
-    height: 180,
-    position: 'relative',
+    backgroundColor: COLORS.surface,
+    paddingVertical: 20,
+    paddingHorizontal: 16,
+    marginHorizontal: 16,
+    marginTop: 14,
     marginBottom: 14,
-  },
-  bannerImg: {
-    width: '100%',
-    height: '100%',
-  },
-  bannerOverlay: {
-    ...StyleSheet.absoluteFillObject,
-    backgroundColor: 'rgba(15, 23, 42, 0.65)',
-    justifyContent: 'center',
+    borderRadius: 20,
     alignItems: 'center',
-    paddingHorizontal: 20,
+    borderWidth: 1,
+    borderColor: COLORS.borderLight,
+    ...SHADOWS.small,
+  },
+  logoBannerImg: {
+    width: 90,
+    height: 90,
+    marginBottom: 10,
   },
   bannerTitle: {
-    color: '#FFF',
-    fontSize: 22,
+    color: COLORS.textPrimary,
+    fontSize: 18,
     fontWeight: '800',
     textAlign: 'center',
   },
   bannerTagline: {
-    color: COLORS.accentLight,
-    fontSize: 13,
-    fontWeight: '600',
-    marginTop: 4,
+    color: COLORS.primary,
+    fontSize: 12,
+    fontWeight: '700',
+    marginTop: 2,
   },
   doctorDetailCard: {
     backgroundColor: COLORS.surface,
@@ -162,10 +175,10 @@ const styles = StyleSheet.create({
     marginBottom: 14,
   },
   docAvatar: {
-    width: 70,
-    height: 70,
-    borderRadius: 35,
-    borderWidth: 2,
+    width: 76,
+    height: 76,
+    borderRadius: 38,
+    borderWidth: 3,
     borderColor: COLORS.accentLight,
   },
   docName: {
@@ -217,6 +230,31 @@ const styles = StyleSheet.create({
     fontSize: 12,
     color: COLORS.textPrimary,
     fontWeight: '600',
+  },
+  playProtectCard: {
+    backgroundColor: COLORS.warningBg,
+    borderRadius: 18,
+    padding: 16,
+    marginHorizontal: 16,
+    marginVertical: 10,
+    borderWidth: 1,
+    borderColor: 'rgba(217, 119, 6, 0.3)',
+  },
+  playProtectHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 6,
+  },
+  playProtectTitle: {
+    fontSize: 14,
+    fontWeight: '800',
+    color: COLORS.warning,
+    flex: 1,
+  },
+  playProtectDesc: {
+    fontSize: 12,
+    color: COLORS.textSecondary,
+    lineHeight: 18,
   },
   mapCard: {
     backgroundColor: COLORS.surface,
@@ -281,3 +319,4 @@ const styles = StyleSheet.create({
     color: COLORS.textPrimary,
   }
 });
+

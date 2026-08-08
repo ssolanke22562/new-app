@@ -1,59 +1,64 @@
 export const COLORS = {
-  // Primary Clinical Palette
+  // Vibrant Primary Clinical Palette
   primary: '#0F766E',       // Deep Clinical Teal
-  primaryDark: '#115E59',   // Rich Shadow Teal
-  primaryLight: '#14B8A6',  // Vivid Mint Teal
-  accent: '#0D9488',        // Accent Mint
-  accentLight: '#CCFBF1',    // Ultra Soft Mint Tint
+  primaryDark: '#0F514C',   // Rich Dark Teal
+  primaryLight: '#0D9488',  // Bright Cyan-Teal
+  primaryAccent: '#0284C7', // Vivid Ocean Cyan
+  accent: '#14B8A6',        // Vibrant Mint Accent
+  accentLight: '#E0F2FE',   // Crisp Sky Blue Tint
+  accentSoft: '#F0FDFA',    // Ultra Soft Mint Surface
 
   // Backgrounds & Surface
-  background: '#F8FAFC',    // Pure Fresh Clinical Slate Tint
-  surface: '#FFFFFF',       // Card Surface White
-  surfaceSecondary: '#F1F5F9', // Elevated Card Neutral
-  surfaceGlass: 'rgba(255, 255, 255, 0.92)',
+  background: '#F1F5F9',    // Crisp Light Slate Background
+  surface: '#FFFFFF',       // Pure White Card Surface
+  surfaceSecondary: '#F8FAFC', // Soft Neutral Card Tint
+  surfaceGlass: 'rgba(255, 255, 255, 0.95)',
+  surfaceHighlight: '#EFF6FF', // Soft Highlight Blue
 
-  // Text Hierarchy
-  textPrimary: '#0F172A',   // High Contrast Dark Slate
-  textSecondary: '#475569', // Muted Body Slate
-  textMuted: '#94A3B8',     // Subtitle Grey
+  // High Contrast Text Hierarchy
+  textPrimary: '#0F172A',   // Deep Charcoal Slate (Ultra High Readability)
+  textSecondary: '#334155', // Muted Body Charcoal
+  textMuted: '#64748B',     // Subtitle Grey
   textLight: '#FFFFFF',     // Crisp White Text
 
-  // Medical Alert & Badges
-  emergency: '#DC2626',     // Urgent Red
-  emergencyBg: '#FEF2F2',   // Soft Red Tint
-  success: '#16A34A',       // Success Green
-  successBg: '#F0FDF4',     // Soft Green Tint
+  // Medical Badges & Alerts
+  emergency: '#E11D48',     // High-Vibrancy Medical Red
+  emergencyBg: '#FFE4E6',   // Soft Red Tint
+  success: '#059669',       // Deep Emerald Green
+  successBg: '#D1FAE5',     // Light Emerald Tint
   warning: '#D97706',       // Amber Warning
-  warningBg: '#FFFBEB',     // Soft Amber Tint
-  info: '#2563EB',          // Informational Blue
-  infoBg: '#EFF6FF',        // Soft Blue Tint
+  warningBg: '#FEF3C7',     // Amber Tint
+  info: '#2563EB',          // Royal Blue Info
+  infoBg: '#DBEAFE',        // Royal Blue Tint
 
   // Borders & Dividers
-  border: '#E2E8F0',
-  borderLight: '#F1F5F9',
-  shadow: 'rgba(15, 118, 110, 0.08)'
+  border: '#CBD5E1',        // Crisp Border
+  borderLight: '#E2E8F0',   // Subtle Border
+  borderFocus: '#0EA5E9',   // Active Input Border Accent
+  shadow: 'rgba(15, 23, 42, 0.08)'
 };
 
 export const SHADOWS = {
   small: {
-    shadowColor: '#0F766E',
+    shadowColor: '#0F172A',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.06,
-    shadowRadius: 4,
-    elevation: 2,
+    shadowRadius: 5,
+    elevation: 3,
   },
   medium: {
-    shadowColor: '#0F766E',
-    shadowOffset: { width: 0, height: 6 },
+    shadowColor: '#0F172A',
+    shadowOffset: { width: 0, height: 5 },
     shadowOpacity: 0.1,
     shadowRadius: 12,
-    elevation: 4,
+    elevation: 6,
   },
   large: {
-    shadowColor: '#0F766E',
-    shadowOffset: { width: 0, height: 12 },
-    shadowOpacity: 0.15,
-    shadowRadius: 24,
-    elevation: 8,
+    shadowColor: '#0F172A',
+    shadowOffset: { width: 0, height: 10 },
+    shadowOpacity: 0.14,
+    shadowRadius: 20,
+    elevation: 10,
   }
 };
+

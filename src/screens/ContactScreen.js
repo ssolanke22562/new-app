@@ -43,7 +43,7 @@ export const ContactScreen = () => {
   };
 
   const handleWhatsApp = () => {
-    const text = encodeURIComponent("Hello Dr. Ganesh Janjal, I would like to inquire about dental treatment.");
+    const text = encodeURIComponent("Hello Dr. Ganesh Janjal, I would like to inquire about dental treatment at Dr. Patil's Centre of Advance Dentistry.");
     Linking.openURL(`https://wa.me/${CLINIC_INFO.whatsapp}?text=${text}`);
   };
 
@@ -175,7 +175,7 @@ export const ContactScreen = () => {
         </TouchableOpacity>
       </View>
 
-      <View style={{ height: 100 }} />
+      <View style={{ height: 140 }} />
     </ScrollView>
   );
 };

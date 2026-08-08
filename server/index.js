@@ -17,7 +17,7 @@ const ALL_SLOTS = [
 
 // Health Check
 app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', clinic: 'Centre For Advance Dentistry', timestamp: new Date() });
+  res.json({ status: 'ok', clinic: "Dr. Patil's Centre of Advance Dentistry", timestamp: new Date() });
 });
 
 // Clinic Config (Holiday Banner, Working Hours)

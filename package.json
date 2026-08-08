@@ -9,7 +9,8 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "server": "node server/index.js",
-    "dev": "concurrently \"npm run server\" \"npm run web\""
+    "dev": "concurrently \"npm run server\" \"npm run web\"",
+    "build:pwa": "node prepare_pwa.js"
   },
   "dependencies": {
     "@react-navigation/bottom-tabs": "^6.5.11",

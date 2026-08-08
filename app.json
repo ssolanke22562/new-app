@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Centre For Advance Dentistry",
-    "slug": "centre-for-advance-dentistry",
+    "name": "Dr. Patil's Centre of Advance Dentistry",
+    "slug": "dr-patils-centre-of-advance-dentistry",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -16,9 +16,9 @@
     ],
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.advancedentistry.app",
+      "bundleIdentifier": "com.drpatils.advancedentistry",
       "infoPlist": {
-        "NSLocationWhenInUseUsageDescription": "Allows the app to show your location relative to Centre For Advance Dentistry for turn-by-turn directions.",
+        "NSLocationWhenInUseUsageDescription": "Allows the app to show your location relative to Dr. Patil's Centre of Advance Dentistry for turn-by-turn directions.",
         "NSCameraUsageDescription": "Allows taking photos of dental concerns for appointment consults."
       }
     },
@@ -27,7 +27,8 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#0F766E"
       },
-      "package": "com.advancedentistry.app",
+      "package": "com.drpatils.advancedentistry",
+      "versionCode": 1,
       "permissions": [
         "ACCESS_FINE_LOCATION",
         "ACCESS_COARSE_LOCATION",
@@ -40,7 +41,7 @@
       "bundler": "webpack"
     },
     "extra": {
-      "clinicName": "Centre For Advance Dentistry",
+      "clinicName": "Dr. Patil's Centre of Advance Dentistry",
       "doctorName": "Dr. Ganesh Janjal",
       "coordinates": {
         "latitude": 19.8665247,
@@ -49,7 +50,11 @@
       "phone": "+91 98765 43210",
       "emergencyPhone": "+91 98765 00000",
       "whatsapp": "+919876543210",
-      "address": "Centre For Advance Dentistry, Near Kranti Chowk, Chhatrapati Sambhajinagar (Aurangabad), Maharashtra 431001"
-    }
+      "address": "Dr. Patil's Centre of Advance Dentistry, Near Kranti Chowk, Chhatrapati Sambhajinagar (Aurangabad), Maharashtra 431001",
+      "eas": {
+        "projectId": "702fed36-4316-4422-9040-6f353fbf3855"
+      }
+    },
+    "owner": "smith.exe"
   }
 }

@@ -1,18 +1,20 @@
 {
   "files": {
-    "main.js": "/static/js/main.a2591045.js",
+    "main.js": "/static/js/main.b37151b4.js",
     "static/js/881.b1cb6f86.js": "/static/js/881.b1cb6f86.js",
+    "static/media/dr_ganesh_janjal.png": "/static/media/dr_ganesh_janjal.b42b8fde828a7321a3ce.png",
+    "static/media/logo.png": "/static/media/logo.6d559f6c0821f47d37cc.png",
     "favicon.ico": "/favicon.ico",
     "index.html": "/index.html",
-    "manifest.json": "/manifest.json",
-    "serve.json": "/serve.json",
     "favicon-32.png": "/favicon-32.png",
+    "manifest.json": "/manifest.json",
     "favicon-16.png": "/favicon-16.png",
-    "main.a2591045.js.map": "/static/js/main.a2591045.js.map",
+    "serve.json": "/serve.json",
+    "main.b37151b4.js.map": "/static/js/main.b37151b4.js.map",
     "881.b1cb6f86.js.map": "/static/js/881.b1cb6f86.js.map"
   },
   "entrypoints": [
     "static/js/881.b1cb6f86.js",
-    "static/js/main.a2591045.js"
+    "static/js/main.b37151b4.js"
   ]
 }

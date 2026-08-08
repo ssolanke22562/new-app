@@ -1,5 +1,5 @@
 export const CLINIC_INFO = {
-  name: "Centre For Advance Dentistry",
+  name: "Dr. Patil's Centre of Advance Dentistry",
   tagline: "Your Smile, Our Priority",
   doctorName: "Dr. Ganesh Janjal",
   qualifications: "B.D.S., M.D.S. (Oral & Maxillofacial Surgery)",
@@ -17,7 +17,7 @@ export const CLINIC_INFO = {
     longitude: 75.3409493
   },
   address: "Plot No. 14, Near Kranti Chowk, Opposite City Mall, Chhatrapati Sambhajinagar (Aurangabad), Maharashtra 431001",
-  bio: "Dr. Ganesh Janjal is a renowned Dental Surgeon & Implantologist with over 12 years of specialized clinical expertise in advanced root canal therapy, painless dental implantations, and cosmetic smile transformations. Honored with national dental excellence awards, Dr. Janjal is committed to clinical precision, ultra-hygienic sterilization, and patient-first compassionate care.",
+  bio: "Dr. Ganesh Janjal is a renowned Dental Surgeon & Implantologist at Dr. Patil's Centre of Advance Dentistry with over 12 years of specialized clinical expertise in advanced root canal therapy, painless dental implantations, and cosmetic smile transformations. Honored with national dental excellence awards, Dr. Janjal is committed to clinical precision, ultra-hygienic sterilization, and patient-first compassionate care.",
   certifications: [
     "Certified Implantologist (ICOI, USA)",
     "Fellow in Microscopic Endodontics",
@@ -56,7 +56,10 @@ export const SERVICES = [
     details: "Preserve your natural tooth with painless rotary endodontic treatment. Advanced apex locators and digital imaging guarantee zero discomfort.",
     benefits: ["Save natural tooth structure", "100% painless single visit", "High success rate"],
     faqs: [
-      { q: "Is Root Canal treatment painful?", a: "Not at Centre For Advance Dentistry! We use modern localized anesthesia and computerized endodontics." }
+      {
+        q: "Is Root Canal treatment painful?",
+        a: "Not at Dr. Patil's Centre of Advance Dentistry! We use modern localized anesthesia and computerized endodontics."
+      }
     ]
   },
   {

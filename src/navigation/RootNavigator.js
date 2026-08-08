@@ -89,13 +89,18 @@ const TabNavigator = ({ navigation }) => {
           tabBarStyle: {
             backgroundColor: COLORS.surface,
             borderTopColor: COLORS.borderLight,
-            height: 60,
+            height: 62,
             paddingBottom: 8,
             paddingTop: 6,
+            elevation: 8,
+            shadowColor: '#000',
+            shadowOffset: { width: 0, height: -2 },
+            shadowOpacity: 0.06,
+            shadowRadius: 4,
           },
           tabBarLabelStyle: {
             fontSize: 11,
-            fontWeight: '600',
+            fontWeight: '700',
           }
         }}
       >

@@ -10,7 +10,7 @@ export const QuickActions = ({ onBookPress }) => {
   };
 
   const handleWhatsApp = () => {
-    const text = encodeURIComponent("Hello Dr. Ganesh Janjal, I would like to inquire about an appointment at Centre For Advance Dentistry.");
+    const text = encodeURIComponent("Hello Dr. Ganesh Janjal, I would like to inquire about an appointment at Dr. Patil's Centre of Advance Dentistry.");
     const url = `whatsapp://send?phone=${CLINIC_INFO.whatsapp}&text=${text}`;
     Linking.canOpenURL(url).then(supported => {
       if (supported) {
@@ -44,19 +44,24 @@ export const QuickActions = ({ onBookPress }) => {
 const styles = StyleSheet.create({
   container: {
     position: 'absolute',
-    bottom: 20,
-    left: 16,
-    right: 16,
-    backgroundColor: COLORS.surfaceGlass,
-    borderRadius: 30,
+    bottom: 74,
+    left: 14,
+    right: 14,
+    backgroundColor: COLORS.surface,
+    borderRadius: 24,
     paddingVertical: 8,
     paddingHorizontal: 12,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
     borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.6)',
-    ...SHADOWS.large,
+    borderColor: COLORS.borderLight,
+    zIndex: 100,
+    elevation: 8,
+    shadowColor: '#0F172A',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.12,
+    shadowRadius: 10,
   },
   iconBtn: {
     alignItems: 'center',
@@ -74,9 +79,9 @@ const styles = StyleSheet.create({
     flex: 1,
     marginLeft: 8,
     backgroundColor: COLORS.primary,
-    paddingVertical: 12,
+    paddingVertical: 10,
     paddingHorizontal: 16,
-    borderRadius: 24,
+    borderRadius: 20,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
@@ -84,7 +89,7 @@ const styles = StyleSheet.create({
   },
   bookBtnText: {
     color: '#FFF',
-    fontSize: 14,
+    fontSize: 13,
     fontWeight: '700',
     letterSpacing: 0.3,
   }

@@ -9,8 +9,9 @@ export const DoctorCard = ({ onFullProfilePress }) => {
     <View style={styles.card}>
       <View style={styles.topRow}>
         <Image
-          source={{ uri: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=400' }}
+          source={require('../../assets/dr_ganesh_janjal.png')}
           style={styles.doctorImg}
+          resizeMode="cover"
         />
         <View style={styles.infoContainer}>
           <View style={styles.badgeRow}>
