@@ -4,11 +4,11 @@ const { execSync } = require('child_process');
 
 console.log('🚀 Step 1: Building Expo Web App...');
 try {
-  execSync('npx expo export --platform web', { stdio: 'inherit' });
+  execSync('npx expo export:web', { stdio: 'inherit' });
 } catch (e) {
-  console.log('Attempting npx expo export:web...');
+  console.log('Attempting npx expo export --platform web...');
   try {
-    execSync('npx expo export:web', { stdio: 'inherit' });
+    execSync('npx expo export --platform web', { stdio: 'inherit' });
   } catch (err) {
     console.error('Build failed, continuing with existing web-build directory if available.');
   }
@@ -115,10 +115,16 @@ const manifestData = {
 fs.writeFileSync(path.join(webBuildDir, 'manifest.json'), JSON.stringify(manifestData, null, 2));
 console.log('✅ Created PWABuilder-ready manifest.json');
 
-// 4. Inject SW Registration into index.html
+// 4. Inject SW Registration & Normalize asset paths in index.html
 const indexPath = path.join(webBuildDir, 'index.html');
 if (fs.existsSync(indexPath)) {
   let html = fs.readFileSync(indexPath, 'utf8');
+  
+  // Replace Windows backslashes in asset URLs with forward slashes for Linux web servers
+  html = html.replace(/href="\\/g, 'href="/')
+             .replace(/src="\\/g, 'src="/')
+             .replace(/href="\\pwa\\/g, 'href="/pwa/');
+
   const swScript = `
   <script>
     if ('serviceWorker' in navigator) {
@@ -134,9 +140,9 @@ if (fs.existsSync(indexPath)) {
   `;
   if (!html.includes('serviceWorker.register')) {
     html = html.replace('</body>', `${swScript}</body>`);
-    fs.writeFileSync(indexPath, html);
-    console.log('✅ Injected Service Worker registration into index.html');
   }
+  fs.writeFileSync(indexPath, html);
+  console.log('✅ Injected Service Worker registration and normalized asset paths in index.html');
 }
 
 console.log('\n🎉 PWA Build Complete! Your `web-build` directory is 100% ready for PWABuilder.');
